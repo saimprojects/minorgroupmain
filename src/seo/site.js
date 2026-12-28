@@ -33,6 +33,11 @@ export const routes = [
     description: 'Discuss your software, SaaS, website or automation project with Minor Group. Send a project inquiry, email our team or call our company number.',
   },
   {
+    path: '/workplace-policy', name: 'Remote Workplace Policy', type: 'WebPage',
+    title: 'Remote Workplace Policy | Minor Group of Technologies',
+    description: 'Learn how Minor Group of Technologies works remotely, coordinates across time zones, shares feedback and measures progress against project goals.',
+  },
+  {
     path: '/careers', name: 'Careers', type: 'CollectionPage',
     title: 'Careers at Minor Group | Open Positions',
     description: 'Minor Group is hiring a Sales Executive, Video Editor, Motion Designer, Roblox Game Developer, and Game Developer. See requirements and apply by email.',
