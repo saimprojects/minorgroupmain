@@ -26,7 +26,7 @@ export default function Careers() {
         <div>
           <p className="page-kicker">Minor Group of Technologies</p>
           <h1 className="page-title" id="careers-heading">Careers</h1>
-          <p className="page-lead">Open positions in sales, video editing, and Next.js development. Find your role below and email us your CV.</p>
+          <p className="page-lead">Open positions in sales, video editing, motion design, and game development. Find your role below and email us your CV.</p>
         </div>
         <nav className="careers-index" aria-labelledby="open-roles-heading">
           <h2 id="open-roles-heading">Open roles</h2>

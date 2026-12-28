@@ -35,7 +35,7 @@ export const routes = [
   {
     path: '/careers', name: 'Careers', type: 'CollectionPage',
     title: 'Careers at Minor Group | Open Positions',
-    description: 'Explore Sales Executive, Video Editor, and Next.js Developer openings at Minor Group of Technologies. Read the role requirements and apply by email.',
+    description: 'Minor Group is hiring a Sales Executive, Video Editor, Motion Designer, Roblox Game Developer, and Game Developer. See requirements and apply by email.',
   },
   {
     path: '/services/tam-system-development', name: 'Travel Agency Management', type: 'WebPage',
