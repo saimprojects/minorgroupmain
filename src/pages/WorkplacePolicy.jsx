@@ -24,7 +24,7 @@ export default function WorkplacePolicy() {
       </section>
       <section className="shell careers-contact">
         <h2>Considering a role?</h2>
-        <p><Link to="/careers">Explore open positions</Link> or <a href={`mailto:${company.email}`}>email our team</a> to ask about meeting times and collaboration for a specific role.</p>
+        <p><Link to="/careers">Explore open positions</Link> or <a href={`mailto:${company.careersEmail}`}>email our team</a> to ask about meeting times and collaboration for a specific role.</p>
       </section>
     </div>
   )

@@ -4,7 +4,7 @@ import { company } from '../data/company.js'
 import { openings } from '../data/careers.js'
 import './Careers.css'
 
-const applicationEmail = company.email.toLowerCase()
+const applicationEmail = company.careersEmail
 
 function applicationLink(opening) {
   const subject = encodeURIComponent(`Application - ${opening.title}`)
