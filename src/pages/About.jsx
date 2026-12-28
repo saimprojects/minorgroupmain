@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
 
-const founderImage = 'https://res.cloudinary.com/dxommxt6d/image/upload/v1767509276/Saim_smxepz.webp'
 
 export default function About() {
 
@@ -32,12 +31,11 @@ export default function About() {
     </section>
 
     <section className="content-section shell split-layout founder-section">
-      <figure className="about-founder">
-        <img src={founderImage} alt="Muhammad Saim, founder of Minor Group of Technologies" width="800" height="1000" loading="lazy" />
-        <figcaption className="founder-caption"><strong>Muhammad Saim</strong><span>Founder & Chief Executive Officer</span></figcaption>
-      </figure>
+      <div>
+        <p className="page-kicker">Founder &amp; Chief Executive Officer</p>
+        <h2 className="section-heading-text">Muhammad Saim</h2>
+      </div>
       <div className="editorial-copy">
-        <p className="page-kicker">The person behind the work</p>
         <h2 className="section-heading-text">A product mindset.<br />A practical approach.</h2>
         <p>Muhammad Saim focuses on SaaS platforms, automation and business infrastructure. His approach brings technical decisions back to a simple question: how will this make the business work better?</p>
         <p>That thinking runs through Minor Group’s work, from the first workflow discussion to the details of the final interface.</p>
