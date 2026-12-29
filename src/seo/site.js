@@ -75,7 +75,7 @@ export const routes = [
   {
     path: '/blog', name: 'Blog', type: 'CollectionPage',
     title: 'Dashboard, Software & Website Guides | Minor Group',
-    description: 'Practical guides for US businesses planning dashboards, reporting automation, custom software and websites. Compare options and prepare a clear project brief.',
+    description: 'Explore practical guides to travel agency software, dashboards, reporting automation and website development. Compare options and plan your next project.',
   },
   ...posts.map(post => ({
     path: `/blog/${post.slug}`, name: post.title, type: 'WebPage',

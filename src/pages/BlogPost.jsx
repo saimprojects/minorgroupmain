@@ -18,7 +18,7 @@ export default function BlogPost() {
     <article lang="en-US">
       <header className="article-hero shell">
         <nav className="detail-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><Link to="/blog">Blog</Link><span aria-current="page">{post.category}</span></nav>
-        <p className="page-kicker">{post.category} · A guide for US businesses</p>
+        <p className="page-kicker">{post.category} · {post.audience || 'A guide for US businesses'}</p>
         <h1>{post.title}</h1>
         <p className="article-deck">{post.description}</p>
         <div className="article-byline"><Link to="/about">By Minor Group of Technologies</Link><time dateTime={post.publishedAt}>{formatPostDate(post.publishedAt)}</time><span>{post.readTime}</span></div>

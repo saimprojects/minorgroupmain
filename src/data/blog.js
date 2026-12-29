@@ -6,7 +6,8 @@ import platform from './blog/custom-dashboard-vs-power-bi.js'
 import reporting from './blog/automated-business-reporting.js'
 import dashboardCost from './blog/custom-dashboard-development-cost.js'
 import fulfillment from './blog/order-fulfillment-dashboard.js'
-export const posts = [fulfillment, dashboardCost, company, requirements, platform, reporting, software, website]
+import umrahBooking from './blog/umrah-booking-software-pakistan.js'
+export const posts = [umrahBooking, fulfillment, dashboardCost, company, requirements, platform, reporting, software, website]
 export const getPost = slug => posts.find(post => post.slug === slug)
 export const getRelatedPosts = post => {
   const preferred = (post.relatedSlugs || []).map(getPost).filter(Boolean)
