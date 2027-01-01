@@ -6,7 +6,7 @@ export default function RefundPolicy() {
     window.scrollTo(0, 0)
   }, [])
 
-  const lastUpdated = 'March 1, 2026'
+  const lastUpdated = 'January 1, 2027'
 
   // Refund scenarios
   const refundScenarios = [
@@ -51,9 +51,9 @@ export default function RefundPolicy() {
     <div className="legal-page">
       {/* HERO SECTION */}
       <section className="legal-hero shell">
-        <nav className="detail-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><span aria-hidden="true">/</span><Link to="/legal">Legal</Link><span aria-hidden="true">/</span><span aria-current="page">Refund Policy</span></nav>
-        <p className="page-kicker">Money-Back Guarantee</p>
-        <h1 className="page-title">Refund Policy</h1>
+        <nav className="detail-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><span aria-hidden="true">/</span><Link to="/legal">Legal</Link><span aria-hidden="true">/</span><span aria-current="page">Refund & Return Policy</span></nav>
+        <p className="page-kicker">Digital services</p>
+        <h1 className="page-title">Refund & Return Policy</h1>
         
         <p className="legal-date">Last Updated: {lastUpdated}</p>
       </section>
@@ -80,8 +80,12 @@ export default function RefundPolicy() {
           <div className="prose prose-sky max-w-none mb-8">
             <p className="text-sky-700 text-lg leading-relaxed">
               At <span className="font-semibold text-sky-900">Minor Group of Technologies</span>, we want you to be completely satisfied 
-              with our services. This Refund Policy outlines the terms and conditions under which refunds may be issued for our 
+              with our services. This Refund & Return Policy outlines the terms and conditions under which refunds may be issued for our 
               software development services.
+            </p>
+            <h2 className="mt-6 mb-3 text-2xl font-bold">Returns for digital orders</h2>
+            <p>We deliver our work digitally, so there is no physical item to send back. If you receive the wrong files, cannot open a delivery link or find that a deliverable is missing, email <a href="mailto:Contact@minorgroup.site" className="underline">Contact@minorgroup.site</a> with your invoice reference and a description of the issue. See our <Link to="/shipping" className="underline">Shipping &amp; Digital Delivery Policy</Link> for help with access.</p>
+            <p className="mt-3">You can request a refund without mailing anything back. The eligibility rules and request steps below apply.
             </p>
           </div>
 
@@ -373,7 +377,7 @@ export default function RefundPolicy() {
                 Contact Us
               </h2>
               <div className="ml-11 space-y-6 text-sky-700">
-                <p>If you have any questions about our Refund Policy, please contact us:</p>
+                <p>If you have any questions about our Refund & Return Policy, please contact us:</p>
                 
                 <div className="bg-sky-50 rounded-none p-6 border border-sky-100">
                   <h3 className="font-bold text-sky-900 mb-3">Minor Group of Technologies</h3>
@@ -406,7 +410,7 @@ export default function RefundPolicy() {
           {/* Acknowledgment Section */}
           <div className="mt-12 p-6 bg-sky-50 rounded-none border border-sky-100 text-center">
             <p className="text-sm text-sky-700">
-              By making a payment for our services, you acknowledge that you have read, understood, and agree to this Refund Policy.
+              By making a payment for our services, you acknowledge that you have read, understood, and agree to this Refund & Return Policy.
             </p>
             <div className="mt-4 flex flex-wrap justify-center gap-3">
               <Link 

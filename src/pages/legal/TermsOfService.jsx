@@ -192,7 +192,7 @@ export default function TermsOfService() {
                   <li>Payment schedules will be outlined in the project agreement</li>
                   <li>Invoices are due within the timeframe specified on the invoice</li>
                   <li>Late payments may incur interest or result in project suspension</li>
-                  <li>All fees are non-refundable except as explicitly stated in our Refund Policy</li>
+                  <li>All fees are non-refundable except as explicitly stated in our Refund & Return Policy</li>
                   <li>Prices are in PKR or USD as agreed upon</li>
                 </ul>
               </div>
@@ -212,7 +212,7 @@ export default function TermsOfService() {
                   <li>For subscription-based services, cancellations will take effect at the end of the current billing period</li>
                   <li>Refunds are processed within 10-15 business days of approval</li>
                 </ul>
-                <p className="mt-3">Please refer to our <Link to="/refund" className="text-sky-600 underline">Refund Policy</Link> for detailed information.</p>
+                <p className="mt-3">Please refer to our <Link to="/refund" className="text-sky-600 underline">Refund & Return Policy</Link> for detailed information.</p>
               </div>
             </section>
 

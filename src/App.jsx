@@ -22,6 +22,7 @@ import PrivacyPolicy from './pages/legal/PrivacyPolicy.jsx'
 import TermsOfService from './pages/legal/TermsOfService.jsx'
 import CookiePolicy from './pages/legal/CookiePolicy.jsx'
 import Disclaimer from './pages/legal/Disclaimer.jsx'
+import ShippingPolicy from './pages/legal/ShippingPolicy.jsx'
 import RefundPolicy from './pages/legal/RefundPolicy.jsx'
 import GlobalLegalHub from './pages/legal/GlobalLegalHub.jsx'
 
@@ -51,6 +52,7 @@ export function SiteContent() {
           <Route path="/terms" element={<TermsOfService />} />
           <Route path="/cookies" element={<CookiePolicy />} />
           <Route path="/disclaimer" element={<Disclaimer />} />
+          <Route path="/shipping" element={<ShippingPolicy />} />
           <Route path="/refund" element={<RefundPolicy />} />
           <Route path="/legal" element={<GlobalLegalHub />} />
           <Route path="*" element={<NotFound />} />

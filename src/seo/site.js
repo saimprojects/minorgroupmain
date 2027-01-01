@@ -102,19 +102,24 @@ export const routes = [
     description: 'Read the Minor Group of Technologies disclaimer covering website information, external links and the limitations that apply to our published content.',
   },
   {
-    path: '/refund', name: 'Refund Policy', type: 'WebPage',
-    title: 'Refund & Cancellation Policy | Minor Group',
-    description: 'Review the refund and cancellation policy for Minor Group of Technologies services, including eligibility, project milestones and request procedures.',
+    path: '/refund', name: 'Refund & Return Policy', type: 'WebPage',
+    title: 'Refund & Return Policy | Minor Group',
+    description: 'Learn how returns work for digital orders from Minor Group of Technologies, when refunds are available and how to submit a cancellation or refund request.',
+  },
+  {
+    path: '/shipping', name: 'Shipping & Digital Delivery Policy', type: 'WebPage',
+    title: 'Shipping & Digital Delivery Policy | Minor Group',
+    description: 'See how Minor Group of Technologies delivers digital projects and account access, where to find delivery dates and how to report missing files or links.',
   },
   {
     path: '/legal', name: 'Legal Hub', type: 'CollectionPage',
     title: 'Legal Policies & Terms | Minor Group of Technologies',
-    description: 'Find Minor Group of Technologies privacy, cookie, refund and cancellation policies, terms of service and website disclaimer in one legal resource hub.',
+    description: 'Find Minor Group of Technologies privacy, cookie, refund, return and digital delivery policies, terms of service and website disclaimer in one legal resource hub.',
   },
 ]
 
 const routeIndex = new Map(routes.map(route => [route.path, route]))
-const legalPaths = new Set(['/privacy', '/terms', '/cookies', '/disclaimer', '/refund'])
+const legalPaths = new Set(['/privacy', '/terms', '/cookies', '/disclaimer', '/refund', '/shipping'])
 
 function normalizePath(pathname = '/') {
   let path

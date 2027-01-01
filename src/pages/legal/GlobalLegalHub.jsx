@@ -19,7 +19,7 @@ export default function GlobalLegalHub() {
     { id: 'gdpr', label: 'GDPR (EU)', icon: '', region: 'Europe' },
     { id: 'ccpa', label: 'CCPA (California)', icon: '', region: 'USA' },
     { id: 'disclaimer', label: 'Disclaimer', icon: '', region: 'Global' },
-    { id: 'refund', label: 'Refund Policy', icon: '', region: 'Global' },
+    { id: 'refund', label: 'Refund & Return Policy', icon: '', region: 'Global' },
   ]
 
   return (
@@ -30,6 +30,7 @@ export default function GlobalLegalHub() {
         <p className="page-kicker">Global Compliance Center</p>
         <h1 className="page-title">Legal Hub</h1>
         <p className="page-lead">One Place for All Legal Information</p>
+        <p className="mt-4"><Link className="underline" to="/refund">Refund &amp; Return Policy</Link> · <Link className="underline" to="/shipping">Shipping &amp; Digital Delivery Policy</Link></p>
         <p className="legal-date">Last Updated: {lastUpdated}</p>
       </section>
 
@@ -318,7 +319,7 @@ export default function GlobalLegalHub() {
               <div className="space-y-6">
                 <div className="flex items-center gap-3 border-b border-sky-100 pb-4">
                   <div>
-                    <h2 className="text-2xl font-bold text-sky-900">Refund Policy</h2>
+                    <h2 className="text-2xl font-bold text-sky-900">Refund & Return Policy</h2>
                     <p className="text-sm text-sky-500">Our commitment to fair refunds</p>
                   </div>
                 </div>
